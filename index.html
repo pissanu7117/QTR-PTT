@@ -58,7 +58,7 @@ h2{color:#173d68}h3{color:#1c4e80;font-size:15px}label{font-size:13px;color:#243
 #tripSaveDialog h2{margin:0 0 8px}
 #tripSaveDialog .tripSaveActions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 #tripSaveDialog [hidden]{display:none}
-</style></head><body>
+</style><style id="ptt-wmt-actions">#workDate,#workDate::-webkit-datetime-edit{font-weight:800} .pttActionGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.pttActionGrid .btn{width:100%;padding:12px 4px;font-size:clamp(12px,3.5vw,15px);border-radius:13px;line-height:1.22;min-height:48px}.pttActionGrid #previewReport{background:#e2e8f0;color:#24364b;border:1px solid #a8b8cb}.pttActionGrid #save,.pttActionGrid #save.is-saved{background:#163c78;color:white}.pttActionGrid #share{background:#facc15;color:#222}.pttActionGrid #sharePhotos{background:#087e83;color:white}.pttActionGrid #copy{background:#5545a5;color:white}.pttActionGrid #new{background:#07843e;color:white}#pttPreview[hidden]{display:none!important}#closePttPreview{margin-top:10px}</style></head><body>
 <header class="brandHeader bannerPhoto" aria-label="QRP รายงานการขนส่งสินค้า โลโก้ Pathum Transport ด้านขวา"></header>
 <main class="wrap"><div class="introNote">ⓘ บันทึกข้อมูลการรับ–ส่งสินค้า พร้อมรูปภาพ และแชร์รายงานเข้า <strong>LINE</strong> · เวอร์ชัน <strong data-qrp-version></strong></div>
 <section class="card tripCard"><h2 class="sectionTitle">🚚 ข้อมูลประจำงาน <span class="sectionTag">รายละเอียดเที่ยววิ่ง</span></h2>
@@ -75,7 +75,7 @@ h2{color:#173d68}h3{color:#1c4e80;font-size:15px}label{font-size:13px;color:#243
 <div id="photoSummary" class="photoSummary"></div>
 <button id="openScanner" type="button" hidden>สแกนเอกสาร</button>
 </section>
-<section class="card reportCard"><h2 class="sectionTitle">📋 สร้างรายงาน / ส่ง LINE <span class="sectionTag">QRP V<span data-qrp-version></span></span></h2><h3>ข้อความพร้อมส่ง LINE</h3><div class="reportSummaryLabel">📋 รายงานรวมทุกจุดรับ–ส่ง (ข้อความและรูปทั้งหมด)</div><div id="report" class="report">กรอกข้อมูลเพื่อดูตัวอย่างรายงาน</div><div class="tripSaveRow"><button class="btn" id="save">💾 บันทึกเที่ยววิ่ง</button><button id="new" class="btn outline">เริ่มเที่ยวใหม่</button></div><div class="status" id="status" role="status"></div><div class="toolbar"><button id="share" class="btn">💬 1. ส่งข้อความรวม</button><button id="copy" class="btn alt">คัดลอกข้อความรวม</button><button id="sharePhotos" class="btn">🖼️ 2. ส่งรูปทั้งหมด (0)</button></div><p class="sectionnote">ปุ่มด้านล่างส่งรายงานรวมทุกจุด โดยแยกส่งข้อความกับรูปภาพ ส่วนปุ่มใต้แต่ละจุดส่งเฉพาะข้อมูลและรูปของจุดนั้น โดยรายงานจุดรับจะแสดงปลายทางที่เลือกไว้ด้วย การรวมรูปเป็นอัลบั้มใน LINE ขึ้นอยู่กับระบบ LINE</p></section>
+<section class="card reportCard"><h2 class="sectionTitle">📋 สร้างรายงาน / ส่ง LINE <span class="sectionTag">QRP V<span data-qrp-version></span></span></h2><div class="pttActionGrid"><button type="button" class="btn" id="previewReport">📋 ตัวอย่างข้อความก่อนส่ง</button><button class="btn" id="save">▣ บันทึกเที่ยวงาน</button><button id="share" class="btn">ส่งข้อความเข้า LINE</button><button id="sharePhotos" class="btn">▧ ส่งรูปเข้า LINE (0)</button><button id="copy" class="btn">คัดลอกข้อความ</button><button id="new" class="btn">🔄 เริ่มเที่ยวงานใหม่</button></div><div class="status" id="status" role="status"></div><div id="pttPreview" hidden><h3>📋 ตัวอย่างข้อความที่จะส่ง</h3><div class="reportSummaryLabel">📋 รายงานรวมทุกจุดรับ–ส่ง (ข้อความและรูปทั้งหมด)</div><div id="report" class="report">กรอกข้อมูลเพื่อดูตัวอย่างรายงาน</div><button type="button" id="closePttPreview" class="btn outline">ปิด</button></div><p class="sectionnote">ปุ่มด้านล่างส่งรายงานรวมทุกจุด โดยแยกส่งข้อความกับรูปภาพ ส่วนปุ่มใต้แต่ละจุดส่งเฉพาะข้อมูลและรูปของจุดนั้น โดยรายงานจุดรับจะแสดงปลายทางที่เลือกไว้ด้วย การรวมรูปเป็นอัลบั้มใน LINE ขึ้นอยู่กับระบบ LINE</p></section>
 <section class="card" id="historyCard"><div class="fileRow"><h2>📚 ประวัติเที่ยววิ่ง</h2><span class="pill" id="count" aria-live="polite">0 เที่ยว</span></div>
 <div class="field"><label for="historyMonth">เลือกเดือนในประวัติ</label><select id="historyMonth"></select></div>
 <div id="history" class="muted">กำลังโหลดประวัติเที่ยววิ่ง</div><div class="toolbar"><button class="btn outline" id="export">⬇ สำรองข้อมูล JSON</button><label class="upload">⬆ นำเข้าข้อมูล <input id="import" type="file" accept="application/json,.json"></label></div></section>
@@ -126,7 +126,7 @@ function updateTripSaveButton(saved) {
   tripDraftRevision++;
   const button = $('save');
   button.classList.toggle('is-saved', saved);
-  button.textContent = saved ? '✓ บันทึกแล้ว' : '💾 บันทึกเที่ยววิ่ง';
+  button.textContent = saved ? '✓ บันทึกแล้ว' : '▣ บันทึกเที่ยวงาน';
 }
 
 function saveDraft(saved = false) {
@@ -256,7 +256,7 @@ function installFirstAttachments(){
  const div=document.createElement('div');div.innerHTML=attachmentHTML(id);const el=div.firstElementChild;container.appendChild(el);setupAttachment(el);
  }
 }
-function updatePhotoSendLabel(){const count=selectedPhotos('all').length;$('sharePhotos').textContent=`🖼️ 2. ส่งรูปทั้งหมด (${count})`;}
+function updatePhotoSendLabel(){const count=selectedPhotos('all').length;$('sharePhotos').textContent=`▧ ส่งรูปเข้า LINE (${count})`;}
 function renderPhotos(){
  $('photoCount').textContent=photos.length+'/12';
  const summary=[];
@@ -713,4 +713,4 @@ for (const label of document.querySelectorAll('[data-qrp-version]')) {
   label.textContent = appVersion;
 }
 init();
-</script></body></html>
+</script><script>document.getElementById('previewReport').addEventListener('click',()=>{buildReport();const p=document.getElementById('pttPreview');p.hidden=false;p.scrollIntoView({behavior:'smooth',block:'nearest'});});document.getElementById('closePttPreview').addEventListener('click',()=>{document.getElementById('pttPreview').hidden=true;});</script></body></html>
